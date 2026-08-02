@@ -1,0 +1,200 @@
+/* ===========================
+   PAM MONITORING SYSTEM
+   DARK CYBERSECURITY THEME
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f172a;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    color:#fff;
+}
+
+/* Sidebar */
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:260px;
+    height:100vh;
+    background:#111827;
+    padding:20px;
+    overflow-y:auto;
+}
+
+.wrapper{
+    display:flex;
+}
+
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+    margin:20px 0 0 0;
+}
+
+.sidebar li{
+    list-style:none;
+    margin-bottom:10px;
+}
+
+.sidebar h3{
+    color:#3b82f6;
+    text-align:center;
+    margin-bottom:30px;
+    font-weight:bold;
+}
+
+.sidebar ul li a{
+    display:block;
+    color:#cbd5e1;
+    text-decoration:none;
+    padding:14px;
+    border-radius:8px;
+    margin-bottom:10px;
+    transition:.3s;
+}
+
+.sidebar ul li a:hover{
+    background:#3b82f6;
+    color:white;
+}
+
+/* Content */
+
+.content{
+    margin-left:260px;
+    width:calc(100% - 260px);
+    min-height:100vh;
+    padding:30px;
+}
+
+/* Header */
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.topbar h2{
+    font-weight:bold;
+}
+
+/* Cards */
+
+.card{
+    background:#1e293b;
+    border:none;
+    border-radius:15px;
+    color:white;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+.card h3{
+    font-size:30px;
+    margin-top:10px;
+}
+
+/* Tables */
+
+.table{
+    background:#1e293b;
+    color:white;
+}
+
+.table thead{
+    background:#3b82f6;
+}
+
+.table td,
+.table th{
+    vertical-align:middle;
+}
+
+/* Badges */
+
+.badge-high{
+    background:#ef4444;
+}
+
+.badge-medium{
+    background:#f59e0b;
+}
+
+.badge-low{
+    background:#22c55e;
+}
+
+.badge-unread{
+    background:#dc2626;
+}
+
+.badge-read{
+    background:#16a34a;
+}
+
+/* Buttons */
+
+.btn-primary{
+    background:#3b82f6;
+    border:none;
+}
+
+.btn-danger{
+    background:#ef4444;
+    border:none;
+}
+
+.btn-success{
+    background:#22c55e;
+    border:none;
+}
+
+/* Footer */
+
+.footer{
+    margin-top:40px;
+    text-align:center;
+    color:#94a3b8;
+}
+
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:35px;
+}
+
+.logo i{
+    color:#3b82f6;
+}
+
+
+
+
+
+.sidebar a.active{
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+}
